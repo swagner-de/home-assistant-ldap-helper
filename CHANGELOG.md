@@ -2,6 +2,36 @@
 
 <!-- version list -->
 
+## v1.0.4 (2027-01-01)
+
+### Bug Fixes
+
+- **deps**: Update dependency click to v8.5.1
+  ([#35](https://github.com/swagner-de/home-assistant-ldap-helper/pull/35),
+  [`45c1960`](https://github.com/swagner-de/home-assistant-ldap-helper/commit/45c1960c2d67f320b6bab41ca0e5a719e733cefd))
+
+- **deps**: Update dependency ruff to v0.17.8
+  ([`6d70f1e`](https://github.com/swagner-de/home-assistant-ldap-helper/commit/6d70f1e2fdbb0beb51106595db6b029804179c2f))
+
+### Chores
+
+- **deps**: Update actions/setup-python action to v7
+  ([#33](https://github.com/swagner-de/home-assistant-ldap-helper/pull/33),
+  [`6f0191a`](https://github.com/swagner-de/home-assistant-ldap-helper/commit/6f0191acce18e6cfb1d1c492b1a2ee83439857a9))
+
+- **deps**: Update dependency ruff to v0.16.4
+  ([#31](https://github.com/swagner-de/home-assistant-ldap-helper/pull/31),
+  [`5c989ca`](https://github.com/swagner-de/home-assistant-ldap-helper/commit/5c989cacc217c065e2dabfc29cd9ec8fa754a53b))
+
+- **deps**: Update github actions
+  ([#37](https://github.com/swagner-de/home-assistant-ldap-helper/pull/37),
+  [`2ec7997`](https://github.com/swagner-de/home-assistant-ldap-helper/commit/2ec799738df81df1d0ab138ae1c9ea8fd62a611f))
+
+- **deps**: Update github actions
+  ([#34](https://github.com/swagner-de/home-assistant-ldap-helper/pull/34),
+  [`09a49fd`](https://github.com/swagner-de/home-assistant-ldap-helper/commit/09a49fd3d9c0b09a3458284280d6c11824c44d5f))
+
+
 ## v1.0.3 (2026-07-07)
 
 ### Bug Fixes
